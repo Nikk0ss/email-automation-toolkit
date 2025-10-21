@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs & runtime
+*.log
+*.tmp
+*.DS_Store
+
+# Data outputs
+email_log.csv
+email_log.xlsx
+email_log_dedup.csv
+email_log_latest_week.csv
+kpi_summary.csv
+emails_por_categoria.png
+emails_por_owner.png
+volumen_semanal.png
+
+# Python build
+dist/
+build/
+*.egg-info/

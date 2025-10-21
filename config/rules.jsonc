@@ -1,0 +1,19 @@
+// rules.jsonc (comentado). Copiá valores a rules.json (JSON estándar no admite comentarios).
+{
+  "folders": {
+    "root_inbox": "Inbox",
+    "targets": { "EE": "EE", "Safety": "Safety", "Unclassified": "Review" }
+  },
+  "rules": [
+    { "keyword": "meps",     "category": "Energy Efficiency", "owner": "SCOAH", "move_to": "EE",     "priority": 1 },
+    { "keyword": "efficien", "category": "Energy Efficiency", "owner": "SCOAH", "move_to": "EE",     "priority": 2 },
+    { "keyword": "lenor",    "category": "Energy Efficiency", "owner": "SCOAH", "move_to": "EE",     "priority": 3 },
+    { "keyword": "safety",   "category": "Safety",            "owner": "PLW",   "move_to": "Safety", "priority": 1 },
+    { "keyword": "iec",      "category": "Safety",            "owner": "PLW",   "move_to": "Safety", "priority": 2 },
+    { "keyword": "ul",       "category": "Safety",            "owner": "PLW",   "move_to": "Safety", "priority": 3 },
+    { "keyword": "adapter",  "category": "Safety",            "owner": "PLW",   "move_to": "Safety", "priority": 4 }
+  ],
+  "match": { "check_subject": true, "check_body": true, "min_word_len": 3 },
+  "logging": { "log_csv": "email_log.csv", "log_xlsx": "email_log.xlsx" },
+  "notify": { "enabled": false }
+}
